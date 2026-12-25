@@ -7,10 +7,8 @@ https://pbs.twimg.com/media/G9V8lvFaAAAb_WD.jpg
 https://pbs.twimg.com/media/G898r98b0AMCYOg.jpg
 https://pbs.twimg.com/media/G-Jz7bRbUAAyGx1.jpg
 https://pbs.twimg.com/media/G-H3aH-bMAAZtZt.jpg
-https://pbs.twimg.com/media/G-00wm_bcAA7dee.jpg
 https://pbs.twimg.com/media/G_HK6SIXwAADGCA.jpg
 https://pbs.twimg.com/media/G_FpEwjXkAAzeUR.jpg
-https://pbs.twimg.com/media/G-6b3UUWgAAlzNA.jpg
 https://pbs.twimg.com/media/G9V75OKaIAAUxHm.jpg
 https://pbs.twimg.com/media/G_hadIBXgAE05rW.jpg
 https://pbs.twimg.com/media/G_y3auObIAAnusK.jpg
@@ -44,12 +42,10 @@ https://pbs.twimg.com/media/G1FIa0TbcAAKOPV.jpg
 https://pbs.twimg.com/media/HAejz4Jb0AATZGs.jpg
 https://pbs.twimg.com/media/HB17MI1bgAA6hty.jpg
 https://pbs.twimg.com/media/HCqYe9-aMAE0bjn.jpg
-https://pbs.twimg.com/media/HDFJs2Tb0AAdVWY.jpg
 https://pbs.twimg.com/media/HDOhgIxbQAIElVI.jpg
 https://pbs.twimg.com/media/G-H3aDFa0AA-7hb.jpg
 https://pbs.twimg.com/media/HDRLXEIbQAIogUU.jpg
 https://pbs.twimg.com/media/HDVjTErasAAcvzI.jpg
-https://pbs.twimg.com/media/HDGnEBiaMAQIXBs.jpg
 https://pbs.twimg.com/media/HDjYumzbEAEWFLq.jpg
 https://pbs.twimg.com/media/HDnC66jaMAAxALM.jpg
 https://pbs.twimg.com/media/HDnXKQta0AA9A-8.jpg
@@ -96,15 +92,9 @@ https://pbs.twimg.com/media/HEWRUkraIAA_jNJ.jpg
 https://pbs.twimg.com/media/HGqOQMhbsAAyvPc.jpg
 https://pbs.twimg.com/media/HHPbK9BbQAAAeLf.jpg
 https://pbs.twimg.com/media/HINlIsraAAEPorC.jpg
-https://pbs.twimg.com/media/HJFpAGNbAAAihDI.jpg
-https://pbs.twimg.com/media/HJQGwXIXMAAay3x.jpg
-https://pbs.twimg.com/media/HJYiNpoaEAACVkN.jpg
 https://pbs.twimg.com/media/HJYp_M0asAAh1bl.jpg
-https://pbs.twimg.com/media/HJFpRnwbAAAWrd4.jpg
 https://pbs.twimg.com/media/HICg6OAaUAAFTQR.jpg
 https://pbs.twimg.com/media/HJYkjE3bkAApYAQ.jpg
-https://pbs.twimg.com/media/HJYh5BvasAA00rH.jpg
-https://pbs.twimg.com/media/HJappE2bsAE4Jis.png
 https://pbs.twimg.com/media/HINMV0mbIAEndjF.jpg
 https://pbs.twimg.com/media/HINlI2MbgAAQZMH.jpg
 https://pbs.twimg.com/media/HJvVVnHbQAAh3mU.jpg
@@ -140,3 +130,5 @@ https://pbs.twimg.com/media/G_rHhdXbIAA7LKS.jpg
 https://pbs.twimg.com/media/HEWmAukaQAAxtlW.jpg
 https://pbs.twimg.com/media/HGuhWe6boAAQ8Rw.jpg
 https://pbs.twimg.com/media/HGqOQMYbgAAeT-J.jpg
+https://pbs.twimg.com/media/HCFyhyubQAEGKGA.jpg
+https://pbs.twimg.com/media/HB17MHLbsAAPB0T.jpg
